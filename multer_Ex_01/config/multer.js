@@ -6,7 +6,7 @@ const storage = multer.diskStorage({
     cb(null, "./uploads");
   },
   filename: (req, file, cb) => {
-    const newFileName = Date.now() + "-" + Math.round(Math.random() * 1e9);
+    const newFileName = Date.now() + "-" + Math.round(Math.random() * 1E9);
     cb(null, newFileName + path.extname(file.originalname));
   },
 });
